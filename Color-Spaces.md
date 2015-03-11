@@ -1,4 +1,4 @@
-ColorSpaces are mainly handled by the `Litipk.ColorSharp.ColorSpaces.AConvertibleColor` class. All color spaces are represented by subclasses of the former.
+ColorSpaces are mainly handled by the `AConvertibleColor` class in the `Litipk.ColorSharp.ColorSpaces` namespace. All color spaces are represented by subclasses of the former.
 
 ## Supported Color Spaces
 
