@@ -13,7 +13,7 @@ Even if ColorSharp runs smoothly on Mono 3.2, this version is unsupported. This 
 
 ### Monodevelop
 
-If you use Monodevelop, the previous warning about Mono version applies here too, even more, because NuGet integration has improved a lot with the latest versions. We recommend to use Monodevelop >= 5.5 .
+If you use Monodevelop, the previous warning about Mono version applies here too, even more, because NuGet integration has improved a lot with the latest versions. We strongly recommend to use Monodevelop >= 5.5 .
 
 To install the ColorSharp dependency on your project, go to the upper menu and select `Project -> Add NuGet Packages...`, then type _ColorSharp_ in the search bar, select the most recent version and click the `Add Package` button.
 
