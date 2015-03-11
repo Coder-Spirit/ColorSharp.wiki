@@ -7,3 +7,5 @@
   4. [[Advanced Topics]]
     1. [[Matching Functions]]
     2. [[Illuminants]]
+4. [Contributing](https://github.com/Litipk/ColorSharp/blob/master/CONTRIBUTING.md)
+5. [References about Colorimetry](https://github.com/Litipk/ColorSharp/blob/master/REFERENCES.md)
