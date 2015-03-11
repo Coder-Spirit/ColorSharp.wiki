@@ -1,4 +1,6 @@
-Light Spectrum are mainly handled by the `Litipk.ColorSharp.LightSpectrums.ALightSpectrum` class. All light spectrum are represented by subclasses of the former.
+Light Spectrum are mainly handled by the `ALightSpectrum` class in the `Litipk.ColorSharp.LightSpectrums` namespace. All light spectrum are represented by subclasses of the former.
+
+The `ALightSpectrum` class derives from `AConvertibleColor`, because this, every light spectrum can be converted to any of the supported [[color spaces]].
 
 ## Light Spectrum Classes
 
