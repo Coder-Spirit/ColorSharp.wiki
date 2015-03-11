@@ -1,4 +1,4 @@
-**A very personal point of view:** I recommend to use Monodevelop over MS Visual Studio because this way you can ensure better interoperability of your code. It's true that Visual Studio is a more complete IDE and has better integration with NuGet, but someone has to put pressure to ensure a more open ecosystem on the future. 
+**A very personal point of view:** I recommend to use Monodevelop over MS Visual Studio because this way you can ensure better interoperability of your code. It's true that Visual Studio is a more complete IDE and has better integration with NuGet, but someone has to put pressure to ensure a more open ecosystem in the future. 
 
 NuGet is open source, but it's not truly open because it heavily depends on Windows environments if you want to use its more interesting features (like pack).
 
